@@ -1,0 +1,16 @@
+# API Keys and Secrets
+.env
+
+# JSON logs
+chat*.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+*~
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
